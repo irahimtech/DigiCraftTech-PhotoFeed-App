@@ -9,7 +9,7 @@ const App = () => {
         <Routes>
       
           <Route path="/createpost" element={<Createpost/>} />
-          <Route path="/" element={<Feed/>} />
+          <Route path="/feed" element={<Feed/>} />
         </Routes>
       </Router>
     </div>
