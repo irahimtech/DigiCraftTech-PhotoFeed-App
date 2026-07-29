@@ -1,0 +1,8 @@
+# Node/Express patterns
+backend/.env
+backend/node_modules/
+
+# React/Vite patterns
+frontend/node_modules/
+frontend/dist/
+.DS_Store
