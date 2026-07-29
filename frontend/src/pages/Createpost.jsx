@@ -1,4 +1,4 @@
-import React, { useState } from "react"; // 1. useState import kiya
+import { useState } from "react"; // 1. useState import kiya
 import axios from "axios";
 import { Link } from "react-router-dom";
 import { useNavigate } from "react-router-dom";
@@ -15,11 +15,10 @@ const Createpost = () => {
 
     const formData = new FormData(e.target);
 
-    axios
-      .post("http://localhost:3000/createpost", formData)
-      .then((res) => {
+    axios.post("/api/createpost", formData).then((res) => {
         // Success hone par direct feed par redirect karega
-        navigate("/feed");
+        console.log(res.data)
+        navigate("/");
       })
       .catch((err) => {
         console.log(err);
@@ -97,7 +96,7 @@ const Createpost = () => {
             {loading ? "Please wait..." : "Publish Post"}
           </button>
           <Link
-            to="/feed"
+            to="/"
             className="px-4 w-full py-2.5 justify-center text-sm font-medium text-slate-300 bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-slate-700 rounded-xl shadow-md active:scale-[0.98] transition-all duration-200 inline-flex items-center gap-4
             
             "
